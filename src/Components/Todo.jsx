@@ -14,7 +14,7 @@ const Todo = () => {
 
 
     useEffect(() => {
-        axios.get("http://localhost:5555/getLastArray")
+        axios.get("https://todoprojectbackend-1.onrender.com/getLastArray")
         .then((output)=>{
             const response = output.data.message[0].userInput
             const finalResponse = JSON.parse(response)
@@ -32,7 +32,7 @@ const Todo = () => {
         if (go) {
             console.log(tasks);
         
-            axios.post("http://localhost:5555/saveList",{
+            axios.post("https://todoprojectbackend-1.onrender.com/saveList",{
                 userInput: JSON.stringify(tasks)
             })
             .then(()=>{
