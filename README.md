@@ -1,19 +1,21 @@
-# ✅ Todo Project — Client
+# Todo Project - Client
 
-A **React todo application** with a persistent backend — add tasks and never lose them. Part of a full-stack todo setup.
+## Overview
 
-## ✨ Features
+A React todo application with persistent backend storage. Tasks are saved to a MongoDB-backed API, ensuring data survives page refreshes.
 
-- ➕ **Add todos** — instantly save to the backend
-- 🔄 **Persistence** — MongoDB-backed storage
-- 🧩 **Component-based UI** — clean React structure
+## Key Features
 
-## 🧱 Tech Stack
+- **Task creation:** Instantly save todos to the backend
+- **Persistence:** MongoDB-backed storage
+- **Component-based UI:** Clean React component structure
 
-- React 19 + Vite
+## Technology Stack
+
+- React 19 with Vite
 - Axios
 
-## 🚀 Getting Started
+## Getting Started
 
 ```bash
 git clone https://github.com/Tech-Guru19/todoProject.git
@@ -22,10 +24,10 @@ npm install
 npm run dev
 ```
 
-## 🔗 Backend
+## Backend Integration
 
 Requires the [todoProjectBackend](https://github.com/Tech-Guru19/todoProjectBackend) API.
 
-## 👩‍💻 Author
+## Author
 
-**[Obiasogu Esther Chizaram](https://github.com/Tech-Guru19)**
+[Obiasogu Esther Chizaram](https://github.com/Tech-Guru19)
